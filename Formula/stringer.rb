@@ -5,21 +5,21 @@
 class Stringer < Formula
   desc "Codebase archaeology tool that mines git repos for actionable Beads issues"
   homepage "https://github.com/davetashner/stringer"
-  version "1.11.4"
+  version "1.12.0"
   license "MIT"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/davetashner/stringer/releases/download/v1.11.4/stringer_1.11.4_darwin_amd64.tar.gz"
-      sha256 "80ab69fb395ffb2d4e446d6fc52201dac754f934abbc8f7eebdbebe77567ca2f"
+      url "https://github.com/davetashner/stringer/releases/download/v1.12.0/stringer_1.12.0_darwin_amd64.tar.gz"
+      sha256 "282c5211587e9769b35a07065154237d03c0ec80a0e9224c65319eae9f6f05cc"
 
       define_method(:install) do
         bin.install "stringer"
       end
     end
     if Hardware::CPU.arm?
-      url "https://github.com/davetashner/stringer/releases/download/v1.11.4/stringer_1.11.4_darwin_arm64.tar.gz"
-      sha256 "c4cd0d82e260777f8ab4d861022ee624a7be369f12735c7ed7263e7489f0a4c0"
+      url "https://github.com/davetashner/stringer/releases/download/v1.12.0/stringer_1.12.0_darwin_arm64.tar.gz"
+      sha256 "999953a3749f0c2fa54be9f79b4d3e16d551b11a4a788d138d570ca7cd2b92c9"
 
       define_method(:install) do
         bin.install "stringer"
@@ -29,15 +29,15 @@ class Stringer < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/davetashner/stringer/releases/download/v1.11.4/stringer_1.11.4_linux_amd64.tar.gz"
-      sha256 "0f3e0b5b04119c4989ece37c0ad66666b9c901158a38418a92215ae0a0664e7d"
+      url "https://github.com/davetashner/stringer/releases/download/v1.12.0/stringer_1.12.0_linux_amd64.tar.gz"
+      sha256 "386969a55e4cbc57d19cd98e0b72204f1824c37b46959832838836792776e389"
       define_method(:install) do
         bin.install "stringer"
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/davetashner/stringer/releases/download/v1.11.4/stringer_1.11.4_linux_arm64.tar.gz"
-      sha256 "2f9907acabde747b72f7622ed33fe6fdc294297e2a16f3a30a652a23a8c1810f"
+      url "https://github.com/davetashner/stringer/releases/download/v1.12.0/stringer_1.12.0_linux_arm64.tar.gz"
+      sha256 "aad595e0042e515550ed35d8c3258f87099d10c12f6b16713144a21f7d8bdc1d"
       define_method(:install) do
         bin.install "stringer"
       end
